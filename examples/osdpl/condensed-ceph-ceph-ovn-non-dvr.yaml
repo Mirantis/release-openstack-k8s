@@ -16,6 +16,7 @@ spec:
       - orchestration
       - object-storage
       - cloudprober
+      - load-balancer
     ssl:
       public_endpoints:
         api_cert: |-
