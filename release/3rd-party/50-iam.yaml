@@ -197,12 +197,14 @@ spec:
               baseUrl: 'https://keycloak.it.just.works'
               webOrigins:
                 - 'https://horizon.it.just.works'
+                - 'https://skyline.it.just.works'
                 - 'https://keystone.it.just.works'
               redirectUris:
                 - 'https://keystone.it.just.works/v3/OS-FEDERATION/identity_providers/keycloak/protocols/mapped/auth'
                 - 'https://keystone.it.just.works/v3/auth/OS-FEDERATION/identity_providers/keycloak/protocols/mapped/websso/'
                 - 'https://keystone.it.just.works/v3/auth/OS-FEDERATION/websso/'
                 - 'https://horizon.it.just.works/*'
+                - 'https://skyline.it.just.works/*'
               protocolMappers:
                 - name: "iam_roles"
                   protocolMapper: "script-iam-mapper.js"

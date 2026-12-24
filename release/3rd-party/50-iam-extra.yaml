@@ -122,11 +122,13 @@ spec:
               adminUrl: 'https://keycloak-extra.it.just.works'
               baseUrl: 'https://keycloak-extra.it.just.works'
               webOrigins:
+                - 'https://skyline.it.just.works'
                 - 'https://horizon.it.just.works'
                 - 'https://keystone.it.just.works'
               redirectUris:
                 - 'https://keystone.it.just.works/v3/auth/OS-FEDERATION/identity_providers/keycloak/protocols/mapped/websso/'
                 - 'https://horizon.it.just.works/*'
+                - 'https://skyline.it.just.works/*'
               protocolMappers:
                 - name: "iam_roles"
                   protocolMapper: "script-iam-mapper.js"
